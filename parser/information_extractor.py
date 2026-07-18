@@ -90,3 +90,15 @@ def extract_education(text):
                 found.append(keyword)
 
         return sorted(list(set(found)))
+
+@staticmethod
+def extract_experience(text):
+
+        pattern = r'(\d+)\+?\s*(years?|yrs?|months?)'
+
+        match = re.search(pattern, text, re.IGNORECASE)
+
+        if match:
+            return match.group()
+
+        return "Fresher / Not Mentioned"
