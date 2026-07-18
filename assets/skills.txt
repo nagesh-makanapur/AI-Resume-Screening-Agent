@@ -1,0 +1,42 @@
+Python
+Java
+C
+C++
+SQL
+MySQL
+PostgreSQL
+SQLite
+HTML
+CSS
+JavaScript
+React
+Angular
+Node.js
+Express.js
+Spring
+Spring Boot
+Hibernate
+Flask
+Django
+TensorFlow
+PyTorch
+OpenCV
+Machine Learning
+Deep Learning
+NLP
+Docker
+Kubernetes
+Git
+GitHub
+AWS
+Azure
+GCP
+Linux
+REST API
+Microservices
+MongoDB
+Redis
+Kafka
+JUnit
+Maven
+Gradle
