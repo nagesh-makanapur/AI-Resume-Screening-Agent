@@ -10,7 +10,7 @@ name = InformationExtractor.extract_name(text)
 email = InformationExtractor.extract_email(text)
 phone = InformationExtractor.extract_phone(text)
 skills = InformationExtractor.extract_skills(text, skills_db)
-
+education = InformationExtractor.extract_education(text)
 print("="*50)
 print("Name :", name)
 print("Email :", email)
@@ -20,3 +20,8 @@ print("\nSkills Found")
 
 for skill in skills:
     print("-", skill)
+
+print("\nEducation")
+
+for degree in education:
+    print("-", degree)

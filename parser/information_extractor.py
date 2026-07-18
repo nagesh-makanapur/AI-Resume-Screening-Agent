@@ -54,3 +54,39 @@ class InformationExtractor:
                 found_skills.append(skill)
 
         return sorted(list(set(found_skills)))
+    
+
+@staticmethod
+def extract_education(text):
+
+        education_keywords = [
+            "Bachelor of Engineering",
+            "Bachelor of Technology",
+            "B.E",
+            "B.Tech",
+            "M.E",
+            "M.Tech",
+            "MCA",
+            "BCA",
+            "MBA",
+            "B.Sc",
+            "M.Sc",
+            "Diploma",
+            "Computer Science",
+            "Information Technology",
+            "Electronics",
+            "Electrical",
+            "Mechanical",
+            "Civil"
+        ]
+
+        found = []
+
+        lower_text = text.lower()
+
+        for keyword in education_keywords:
+
+            if keyword.lower() in lower_text:
+                found.append(keyword)
+
+        return sorted(list(set(found)))
