@@ -143,7 +143,7 @@ AI-Resume-Screening-Agent/
 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/nagesh-makanapur/AI-Resume-Screening-Agent.git
 ```
 
 2. Navigate to the project directory
