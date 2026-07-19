@@ -1,0 +1,21 @@
+from sentence_transformers import SentenceTransformer
+from sklearn.metrics.pairwise import cosine_similarity
+
+# Load the model only once
+model = SentenceTransformer("all-MiniLM-L6-v2")
+
+
+class SimilarityEngine:
+
+    @staticmethod
+    def calculate_similarity(resume_text, jd_text):
+
+        resume_embedding = model.encode([resume_text])
+        jd_embedding = model.encode([jd_text])
+
+        similarity = cosine_similarity(
+            resume_embedding,
+            jd_embedding
+        )[0][0]
+
+        return round(similarity * 100, 2)

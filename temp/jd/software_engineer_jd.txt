@@ -1,0 +1,29 @@
+Software Engineer - Fresher
+
+Location: Bengaluru
+
+We are looking for a motivated Software Engineer to join our development team.
+
+Required Skills:
+- Java
+- Python
+- SQL
+- Git
+- REST API
+- Spring
+- Spring Boot
+
+Preferred Skills:
+- HTML
+- CSS
+- JavaScript
+- React
+- MySQL
+
+Education:
+- B.E/B.Tech in Computer Science or Information Technology
+
+Experience:
+- Freshers are welcome.
+- Strong problem-solving skills.
+- Good communication skills.
