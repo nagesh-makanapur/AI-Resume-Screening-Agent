@@ -265,6 +265,10 @@ Computer Science and Engineering Graduate
 
 GitHub: https://github.com/nagesh-makanapur
 
-## 📄 License
+## ⚠️ Tradeoffs & Limitations
 
-This project is developed for educational and demonstration purposes as part of the Rooman Technologies Junior AI Research Associate – 24-Hour AI Agent Challenge.
+- Currently supports PDF resume parsing. DOCX support can be added in future versions.
+- Skill extraction relies on a predefined skills database and may not detect uncommon or newly introduced technologies.
+- The scoring weights are manually configured and can be customized for different hiring requirements.
+- Semantic similarity depends on the Sentence Transformer model used.
+- Future versions can integrate Large Language Models (LLMs) for more detailed candidate evaluation and reasoning.
